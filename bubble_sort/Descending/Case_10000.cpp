@@ -1,0 +1,40 @@
+#include <cstdio>
+
+
+void bubble_sort(int arr[], int n) {
+    for (int i = 0; i < n - 1; i++) {
+        for (int j = 0; j < n - i - 1; j++) {
+            if (arr[j] > arr[j + 1]) {
+                int temp = arr[j];
+                arr[j] = arr[j + 1];
+                arr[j + 1] = temp;
+            }
+        }
+    }
+
+    std::printf("\nSorted array is:\n");
+    for (int i = 0; i < n; i++) {
+        std::printf("%d ", arr[i]);
+    }
+    std::printf("\n");
+
+}
+
+int main() {
+    const int n = 10000;
+    int arr[n];
+
+    for (int i = 0; i < n; i++) {
+        arr[i] = n - i;
+    }
+
+    std::printf("Input array:\n");
+    for (int i = 0; i < n; i++) {
+        std::printf("%d ", arr[i]);
+    }
+    std::printf("\n");
+
+    bubble_sort(arr, n);
+
+    return 0;
+}

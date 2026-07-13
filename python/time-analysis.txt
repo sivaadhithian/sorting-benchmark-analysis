@@ -1,0 +1,1028 @@
+
+APPLE M4 Air
+
+BUBBLE SORT
+=== Size: 100 ===
+random              : 0.000249 seconds
+ascending           : 0.000175 seconds
+descending          : 0.000332 seconds
+partially_sorted    : 0.000192 seconds
+duplicates_missing  : 0.000234 seconds
+
+=== Size: 1000 ===
+random              : 0.026363 seconds
+ascending           : 0.019665 seconds
+descending          : 0.033875 seconds
+partially_sorted    : 0.022137 seconds
+duplicates_missing  : 0.026796 seconds
+
+=== Size: 10000 ===
+random              : 2.871507 seconds
+ascending           : 2.151655 seconds
+descending          : 3.280222 seconds
+partially_sorted    : 2.326730 seconds
+duplicates_missing  : 2.961477 seconds
+
+=== Size: 100000 ===
+random              : 291.693823 seconds
+ascending           : 213.259694 seconds
+descending          : 330.373995 seconds
+partially_sorted    : 231.873110 seconds
+duplicates_missing  : 294.141982 seconds
+
+INSERTION SORT
+
+=== Size: 100 ===
+random              : 0.000098 seconds
+ascending           : 0.000006 seconds
+descending          : 0.000156 seconds
+partially_sorted    : 0.000019 seconds
+duplicates_missing  : 0.000085 seconds
+
+=== Size: 1000 ===
+random              : 0.008332 seconds
+ascending           : 0.000051 seconds
+descending          : 0.015348 seconds
+partially_sorted    : 0.001756 seconds
+duplicates_missing  : 0.007450 seconds
+
+=== Size: 10000 ===
+random              : 0.792701 seconds
+ascending           : 0.000439 seconds
+descending          : 1.595266 seconds
+partially_sorted    : 0.186606 seconds
+duplicates_missing  : 0.797673 seconds
+
+=== Size: 100000 ===
+random              : 82.398278 seconds
+ascending           : 0.004342 seconds
+descending          : 161.530956 seconds
+partially_sorted    : 18.763160 seconds
+duplicates_missing  : 82.118764 seconds
+
+SELECTION SORT:
+
+=== Size: 100 ===
+random              : 0.000091 seconds
+ascending           : 0.000079 seconds
+descending          : 0.000094 seconds
+partially_sorted    : 0.000088 seconds
+duplicates_missing  : 0.000084 seconds
+
+=== Size: 1000 ===
+random              : 0.008227 seconds
+ascending           : 0.007855 seconds
+descending          : 0.008656 seconds
+partially_sorted    : 0.008193 seconds
+duplicates_missing  : 0.007510 seconds
+
+=== Size: 10000 ===
+random              : 0.836725 seconds
+ascending           : 0.824390 seconds
+descending          : 0.928775 seconds
+partially_sorted    : 0.824746 seconds
+duplicates_missing  : 0.876481 seconds
+
+=== Size: 100000 ===
+random              : 84.152290 seconds
+ascending           : 81.904529 seconds
+descending          : 91.991543 seconds
+partially_sorted    : 82.244181 seconds
+duplicates_missing  : 83.803617 seconds
+
+MERGE SORT
+
+=== Size: 100 ===
+random              : 0.000085 seconds
+ascending           : 0.000075 seconds
+descending          : 0.000058 seconds
+partially_sorted    : 0.000061 seconds
+duplicates_missing  : 0.000071 seconds
+
+=== Size: 1000 ===
+random              : 0.000748 seconds
+ascending           : 0.000609 seconds
+descending          : 0.000624 seconds
+partially_sorted    : 0.000699 seconds
+duplicates_missing  : 0.000741 seconds
+
+=== Size: 10000 ===
+random              : 0.009900 seconds
+ascending           : 0.007853 seconds
+descending          : 0.007899 seconds
+partially_sorted    : 0.009267 seconds
+duplicates_missing  : 0.010251 seconds
+
+=== Size: 100000 ===
+random              : 0.121834 seconds
+ascending           : 0.095618 seconds
+descending          : 0.101818 seconds
+partially_sorted    : 0.114103 seconds
+duplicates_missing  : 0.123256 seconds
+
+QUICK SORT
+=== Size: 100 ===
+random              : 0.000065 seconds
+ascending           : 0.000045 seconds
+descending          : 0.000041 seconds
+partially_sorted    : 0.000049 seconds
+duplicates_missing  : 0.000021 seconds
+
+=== Size: 1000 ===
+random              : 0.000641 seconds
+ascending           : 0.000413 seconds
+descending          : 0.000447 seconds
+partially_sorted    : 0.000500 seconds
+duplicates_missing  : 0.000339 seconds
+
+=== Size: 10000 ===
+random              : 0.008047 seconds
+ascending           : 0.005294 seconds
+descending          : 0.005485 seconds
+partially_sorted    : 0.005870 seconds
+duplicates_missing  : 0.004767 seconds
+
+=== Size: 100000 ===
+random              : 0.099015 seconds
+ascending           : 0.066033 seconds
+descending          : 0.068324 seconds
+partially_sorted    : 0.074799 seconds
+duplicates_missing  : 0.070167 seconds
+
+HEAP SORT
+
+=== Size: 100 ===
+random              : 0.000082 seconds
+ascending           : 0.000082 seconds
+descending          : 0.000062 seconds
+partially_sorted    : 0.000074 seconds
+duplicates_missing  : 0.000067 seconds
+
+=== Size: 1000 ===
+random              : 0.000882 seconds
+ascending           : 0.000902 seconds
+descending          : 0.000790 seconds
+partially_sorted    : 0.000904 seconds
+duplicates_missing  : 0.000846 seconds
+
+=== Size: 10000 ===
+random              : 0.012771 seconds
+ascending           : 0.013400 seconds
+descending          : 0.011474 seconds
+partially_sorted    : 0.012955 seconds
+duplicates_missing  : 0.012951 seconds
+
+=== Size: 100000 ===
+random              : 0.165980 seconds
+ascending           : 0.168410 seconds
+descending          : 0.165967 seconds
+partially_sorted    : 0.168997 seconds
+duplicates_missing  : 0.173589 seconds
+
+RADIX SORT
+=== Size: 100 ===
+random              : 0.000102 seconds
+ascending           : 0.000046 seconds
+descending          : 0.000049 seconds
+partially_sorted    : 0.000048 seconds
+duplicates_missing  : 0.000032 seconds
+
+=== Size: 1000 ===
+random              : 0.000758 seconds
+ascending           : 0.000472 seconds
+descending          : 0.000497 seconds
+partially_sorted    : 0.000589 seconds
+duplicates_missing  : 0.000363 seconds
+
+=== Size: 10000 ===
+random              : 0.007424 seconds
+ascending           : 0.006083 seconds
+descending          : 0.006298 seconds
+partially_sorted    : 0.006198 seconds
+duplicates_missing  : 0.005274 seconds
+
+=== Size: 100000 ===
+random              : 0.077620 seconds
+ascending           : 0.075883 seconds
+descending          : 0.076430 seconds
+partially_sorted    : 0.077891 seconds
+duplicates_missing  : 0.066644 seconds
+sivaadhithian@sivaadhithians-MacBook-Air python % /usr/local/bin/python3 /Users/sivaadhithian/Documents/Codes/DSA/sorting/python/radixsort.py
+
+=== Size: 100 ===
+random              : 0.000103 seconds
+ascending           : 0.000047 seconds
+descending          : 0.000047 seconds
+partially_sorted    : 0.000045 seconds
+duplicates_missing  : 0.000032 seconds
+
+=== Size: 1000 ===
+random              : 0.000713 seconds
+ascending           : 0.000480 seconds
+descending          : 0.000465 seconds
+partially_sorted    : 0.000488 seconds
+duplicates_missing  : 0.000359 seconds
+
+=== Size: 10000 ===
+random              : 0.007513 seconds
+ascending           : 0.006197 seconds
+descending          : 0.006237 seconds
+partially_sorted    : 0.006011 seconds
+duplicates_missing  : 0.005226 seconds
+
+=== Size: 100000 ===
+random              : 0.077027 seconds
+ascending           : 0.075859 seconds
+descending          : 0.076244 seconds
+partially_sorted    : 0.076745 seconds
+duplicates_missing  : 0.065181 seconds
+
+BUCKET SORT
+
+=== Size: 100 ===
+random              : 0.000024 seconds
+ascending           : 0.000016 seconds
+descending          : 0.000013 seconds
+partially_sorted    : 0.000015 seconds
+duplicates_missing  : 0.000015 seconds
+
+=== Size: 1000 ===
+random              : 0.000139 seconds
+ascending           : 0.000113 seconds
+descending          : 0.000100 seconds
+partially_sorted    : 0.000104 seconds
+duplicates_missing  : 0.000113 seconds
+
+=== Size: 10000 ===
+random              : 0.003278 seconds
+ascending           : 0.000955 seconds
+descending          : 0.000991 seconds
+partially_sorted    : 0.001087 seconds
+duplicates_missing  : 0.001325 seconds
+
+=== Size: 100000 ===
+random              : 0.019201 seconds
+ascending           : 0.013236 seconds
+descending          : 0.011159 seconds
+partially_sorted    : 0.013452 seconds
+duplicates_missing  : 0.014210 seconds
+
+INTEL i5 12450hx
+
+BUBBLE SORT
+=== Size: 100 ===
+random              : 0.000240 seconds
+ascending           : 0.000161 seconds
+descending          : 0.000264 seconds
+partially_sorted    : 0.000185 seconds
+duplicates_missing  : 0.000228 seconds
+
+=== Size: 1000 ===
+random              : 0.034947 seconds
+ascending           : 0.025001 seconds
+descending          : 0.037298 seconds
+partially_sorted    : 0.026726 seconds
+duplicates_missing  : 0.033950 seconds
+
+=== Size: 10000 ===
+random              : 3.709727 seconds
+ascending           : 2.728479 seconds
+descending          : 4.037183 seconds
+partially_sorted    : 2.889715 seconds
+duplicates_missing  : 3.719274 seconds
+
+=== Size: 100000 ===
+random              : 408.368174 seconds
+ascending           : 277.307436 seconds
+descending          : 413.334900 seconds
+partially_sorted    : 296.346340 seconds
+duplicates_missing  : 406.990318 seconds
+
+INSERTION SORT
+=== Size: 100 ===
+random              : 0.000086 seconds
+ascending           : 0.000005 seconds
+descending          : 0.000185 seconds
+partially_sorted    : 0.000018 seconds
+duplicates_missing  : 0.000082 seconds
+
+=== Size: 1000 ===
+random              : 0.009037 seconds
+ascending           : 0.000055 seconds
+descending          : 0.016270 seconds
+partially_sorted    : 0.002342 seconds
+duplicates_missing  : 0.008192 seconds
+
+=== Size: 10000 ===
+random              : 0.879622 seconds
+ascending           : 0.000535 seconds
+descending          : 1.742911 seconds
+partially_sorted    : 0.202435 seconds
+duplicates_missing  : 0.872340 seconds
+
+=== Size: 100000 ===
+random              : 103.164688 seconds
+ascending           : 0.004967 seconds
+descending          : 176.254091 seconds
+partially_sorted    : 20.270737 seconds
+duplicates_missing  : 103.727079 seconds
+
+SELECTION SORT
+
+=== Size: 100 ===
+random              : 0.000118 seconds
+ascending           : 0.000064 seconds
+descending          : 0.000067 seconds
+partially_sorted    : 0.000064 seconds
+duplicates_missing  : 0.000067 seconds
+
+=== Size: 1000 ===
+random              : 0.009461 seconds
+ascending           : 0.009370 seconds
+descending          : 0.010205 seconds
+partially_sorted    : 0.008723 seconds
+duplicates_missing  : 0.008703 seconds
+
+=== Size: 10000 ===
+random              : 0.901571 seconds
+ascending           : 0.882759 seconds
+descending          : 0.945238 seconds
+partially_sorted    : 0.879125 seconds
+duplicates_missing  : 0.911783 seconds
+
+=== Size: 100000 ===
+random              : 95.455826 seconds
+ascending           : 87.206387 seconds
+descending          : 93.256830 seconds
+partially_sorted    : 90.343845 seconds
+duplicates_missing  : 94.739266 seconds
+
+MERGE SORT
+
+=== Size: 100 ===
+random              : 0.000088 seconds
+ascending           : 0.000044 seconds
+descending          : 0.000046 seconds
+partially_sorted    : 0.000046 seconds
+duplicates_missing  : 0.000053 seconds
+
+=== Size: 1000 ===
+random              : 0.000731 seconds
+ascending           : 0.000560 seconds
+descending          : 0.000570 seconds
+partially_sorted    : 0.000675 seconds
+duplicates_missing  : 0.000681 seconds
+
+=== Size: 10000 ===
+random              : 0.010116 seconds
+ascending           : 0.007509 seconds
+descending          : 0.008120 seconds
+partially_sorted    : 0.008812 seconds
+duplicates_missing  : 0.010736 seconds
+
+=== Size: 100000 ===
+random              : 0.128425 seconds
+ascending           : 0.096058 seconds
+descending          : 0.094345 seconds
+partially_sorted    : 0.109971 seconds
+duplicates_missing  : 0.121871 seconds
+
+QUICK SORT
+
+=== Size: 100 ===
+random              : 0.000075 seconds
+ascending           : 0.000037 seconds
+descending          : 0.000033 seconds
+partially_sorted    : 0.000044 seconds
+duplicates_missing  : 0.000018 seconds
+
+=== Size: 1000 ===
+random              : 0.000711 seconds
+ascending           : 0.000429 seconds
+descending          : 0.000404 seconds
+partially_sorted    : 0.000515 seconds
+duplicates_missing  : 0.000381 seconds
+
+=== Size: 10000 ===
+random              : 0.009098 seconds
+ascending           : 0.005183 seconds
+descending          : 0.005237 seconds
+partially_sorted    : 0.006086 seconds
+duplicates_missing  : 0.006014 seconds
+
+=== Size: 100000 ===
+random              : 0.121528 seconds
+ascending           : 0.062959 seconds
+descending          : 0.063541 seconds
+partially_sorted    : 0.072436 seconds
+duplicates_missing  : 0.086984 seconds
+
+HEAP SORT
+
+=== Size: 100 ===
+random              : 0.000072 seconds
+ascending           : 0.000064 seconds
+descending          : 0.000051 seconds
+partially_sorted    : 0.000062 seconds
+duplicates_missing  : 0.000057 seconds
+
+=== Size: 1000 ===
+random              : 0.000972 seconds
+ascending           : 0.001184 seconds
+descending          : 0.000856 seconds
+partially_sorted    : 0.000998 seconds
+duplicates_missing  : 0.000964 seconds
+
+=== Size: 10000 ===
+random              : 0.014156 seconds
+ascending           : 0.014117 seconds
+descending          : 0.012845 seconds
+partially_sorted    : 0.014351 seconds
+duplicates_missing  : 0.016443 seconds
+
+=== Size: 100000 ===
+random              : 0.204662 seconds
+ascending           : 0.175701 seconds
+descending          : 0.166856 seconds
+partially_sorted    : 0.184953 seconds
+duplicates_missing  : 0.199425 seconds
+
+RADIX SORT
+
+=== Size: 100 ===
+random              : 0.000082 seconds
+ascending           : 0.000034 seconds
+descending          : 0.000032 seconds
+partially_sorted    : 0.000032 seconds
+duplicates_missing  : 0.000021 seconds
+
+=== Size: 1000 ===
+random              : 0.000755 seconds
+ascending           : 0.000507 seconds
+descending          : 0.000491 seconds
+partially_sorted    : 0.000507 seconds
+duplicates_missing  : 0.000380 seconds
+
+=== Size: 10000 ===
+random              : 0.008234 seconds
+ascending           : 0.006400 seconds
+descending          : 0.006684 seconds
+partially_sorted    : 0.006536 seconds
+duplicates_missing  : 0.005885 seconds
+
+=== Size: 100000 ===
+random              : 0.119469 seconds
+ascending           : 0.081958 seconds
+descending          : 0.080601 seconds
+partially_sorted    : 0.081531 seconds
+duplicates_missing  : 0.082410 seconds
+
+BUCKET SORT
+
+=== Size: 100 ===
+random              : 0.000058 seconds
+ascending           : 0.000013 seconds
+descending          : 0.000011 seconds
+partially_sorted    : 0.000010 seconds
+duplicates_missing  : 0.000012 seconds
+
+=== Size: 1000 ===
+random              : 0.000167 seconds
+ascending           : 0.000118 seconds
+descending          : 0.000112 seconds
+partially_sorted    : 0.000122 seconds
+duplicates_missing  : 0.000123 seconds
+
+=== Size: 10000 ===
+random              : 0.004670 seconds
+ascending           : 0.005180 seconds
+descending          : 0.001196 seconds
+partially_sorted    : 0.001217 seconds
+duplicates_missing  : 0.001538 seconds
+
+=== Size: 100000 ===
+random              : 0.038138 seconds
+ascending           : 0.018337 seconds
+descending          : 0.023250 seconds
+partially_sorted    : 0.024768 seconds
+duplicates_missing  : 0.047796 seconds
+
+
+windows
+
+INTEL i71300HX
+
+BUBBLE-sort
+
+=== Size: 100 ===
+random              : 0.000384 seconds
+ascending           : 0.000242 seconds
+descending          : 0.000378 seconds
+partially_sorted    : 0.000241 seconds
+duplicates_missing  : 0.000300 seconds
+
+=== Size: 1000 ===
+random              : 0.042039 seconds
+ascending           : 0.030500 seconds
+descending          : 0.046168 seconds
+partially_sorted    : 0.032906 seconds
+duplicates_missing  : 0.038234 seconds
+
+=== Size: 10000 ===
+random              : 4.308482 seconds
+ascending           : 3.155094 seconds
+descending          : 4.759971 seconds
+partially_sorted    : 3.390962 seconds
+duplicates_missing  : 4.741527 seconds
+
+=== Size: 100000 ===
+random              : 450.893889 seconds
+ascending           : 302.707701 seconds
+descending          : 479.679424 seconds
+partially_sorted    : 331.504709 seconds
+duplicates_missing  : 1061.768458 seconds
+PS C:\Users\jaiki\Desktop\sorting-python> 
+
+BUCKET-sort
+
+=== Size: 100 ===
+random              : 0.000055 seconds
+ascending           : 0.000053 seconds
+descending          : 0.000047 seconds
+partially_sorted    : 0.000027 seconds
+duplicates_missing  : 0.000026 seconds
+
+=== Size: 1000 ===
+random              : 0.000265 seconds
+ascending           : 0.000202 seconds
+descending          : 0.000200 seconds
+partially_sorted    : 0.000206 seconds
+duplicates_missing  : 0.000208 seconds
+
+=== Size: 10000 ===
+random              : 0.007557 seconds
+ascending           : 0.002085 seconds
+descending          : 0.001634 seconds
+partially_sorted    : 0.001900 seconds
+duplicates_missing  : 0.002489 seconds
+
+=== Size: 100000 ===
+random              : 0.047723 seconds
+ascending           : 0.030631 seconds
+descending          : 0.026146 seconds
+partially_sorted    : 0.029781 seconds
+duplicates_missing  : 0.034157 seconds
+
+HEAP - sort
+
+=== Size: 100 ===
+random              : 0.000097 seconds
+ascending           : 0.000092 seconds
+descending          : 0.000076 seconds
+partially_sorted    : 0.000093 seconds
+duplicates_missing  : 0.000085 seconds
+
+=== Size: 1000 ===
+random              : 0.001335 seconds
+ascending           : 0.001725 seconds
+descending          : 0.001237 seconds
+partially_sorted    : 0.001435 seconds
+duplicates_missing  : 0.001294 seconds
+
+=== Size: 10000 ===
+random              : 0.021445 seconds
+ascending           : 0.021278 seconds
+descending          : 0.018679 seconds
+partially_sorted    : 0.021697 seconds
+duplicates_missing  : 0.019734 seconds
+
+=== Size: 100000 ===
+random              : 0.278544 seconds
+ascending           : 0.242826 seconds
+descending          : 0.238302 seconds
+partially_sorted    : 0.257270 seconds
+duplicates_missing  : 0.244378 seconds
+
+INSERTION - Sort
+
+=== Size: 100 ===
+random              : 0.000281 seconds
+ascending           : 0.000017 seconds
+descending          : 0.000329 seconds
+partially_sorted    : 0.000087 seconds
+duplicates_missing  : 0.000213 seconds
+
+=== Size: 1000 ===
+random              : 0.020458 seconds
+ascending           : 0.000100 seconds
+descending          : 0.038336 seconds
+partially_sorted    : 0.004756 seconds
+duplicates_missing  : 0.018236 seconds
+
+=== Size: 10000 ===
+random              : 2.840829 seconds
+ascending           : 0.000664 seconds
+descending          : 5.278945 seconds
+partially_sorted    : 0.462283 seconds
+duplicates_missing  : 1.918927 seconds
+
+=== Size: 100000 ===
+random              : 190.238212 seconds
+ascending           : 0.007987 seconds
+descending          : 316.672893 seconds
+partially_sorted    : 32.922753 seconds
+duplicates_missing  : 155.909795 seconds
+
+MERGE - Sort
+
+=== Size: 100 ===
+random              : 0.000080 seconds
+ascending           : 0.000062 seconds
+descending          : 0.000063 seconds
+partially_sorted    : 0.000063 seconds
+duplicates_missing  : 0.000070 seconds
+
+=== Size: 1000 ===
+random              : 0.000905 seconds
+ascending           : 0.000772 seconds
+descending          : 0.000775 seconds
+partially_sorted    : 0.000884 seconds
+duplicates_missing  : 0.000927 seconds
+
+=== Size: 10000 ===
+random              : 0.013036 seconds
+ascending           : 0.010112 seconds
+descending          : 0.010877 seconds
+partially_sorted    : 0.011828 seconds
+duplicates_missing  : 0.018411 seconds
+
+=== Size: 100000 ===
+random              : 0.157658 seconds
+ascending           : 0.124441 seconds
+descending          : 0.124720 seconds
+partially_sorted    : 0.143501 seconds
+duplicates_missing  : 0.176196 seconds
+
+ODD_EVEN - Sort
+
+=== Size: 100 ===
+random              : 0.000221 seconds
+ascending           : 0.000007 seconds
+descending          : 0.000358 seconds
+partially_sorted    : 0.000152 seconds
+duplicates_missing  : 0.000236 seconds
+
+=== Size: 1000 ===
+random              : 0.027673 seconds
+ascending           : 0.000042 seconds
+descending          : 0.037390 seconds
+partially_sorted    : 0.018908 seconds
+duplicates_missing  : 0.026846 seconds
+
+=== Size: 10000 ===
+random              : 2.719262 seconds
+ascending           : 0.000394 seconds
+descending          : 3.373113 seconds
+partially_sorted    : 1.809207 seconds
+duplicates_missing  : 2.720885 seconds
+
+=== Size: 100000 ===
+random              : 307.114375 seconds
+ascending           : 0.002965 seconds
+descending          : 333.809235 seconds
+partially_sorted    : 263.858138 seconds
+duplicates_missing  : 354.011665 seconds
+
+QUICK - Sort
+
+=== Size: 100 ===
+random              : 0.000098 seconds
+ascending           : 0.000050 seconds
+descending          : 0.000053 seconds
+partially_sorted    : 0.000062 seconds
+duplicates_missing  : 0.000037 seconds
+
+=== Size: 1000 ===
+random              : 0.001083 seconds
+ascending           : 0.000644 seconds
+descending          : 0.000603 seconds
+partially_sorted    : 0.000734 seconds
+duplicates_missing  : 0.000509 seconds
+
+=== Size: 10000 ===
+random              : 0.014719 seconds
+ascending           : 0.009091 seconds
+descending          : 0.008083 seconds
+partially_sorted    : 0.009228 seconds
+duplicates_missing  : 0.008392 seconds
+
+=== Size: 100000 ===
+random              : 0.157071 seconds
+ascending           : 0.100480 seconds
+descending          : 0.097552 seconds
+partially_sorted    : 0.103846 seconds
+duplicates_missing  : 0.117011 seconds
+
+RADIX - Sort
+
+=== Size: 100 ===
+random              : 0.000106 seconds
+ascending           : 0.000079 seconds
+descending          : 0.000049 seconds
+partially_sorted    : 0.000051 seconds
+duplicates_missing  : 0.000037 seconds
+
+=== Size: 1000 ===
+random              : 0.001013 seconds
+ascending           : 0.000584 seconds
+descending          : 0.000574 seconds
+partially_sorted    : 0.000594 seconds
+duplicates_missing  : 0.000420 seconds
+
+=== Size: 10000 ===
+random              : 0.009321 seconds
+ascending           : 0.008053 seconds
+descending          : 0.009013 seconds
+partially_sorted    : 0.008690 seconds
+duplicates_missing  : 0.007411 seconds
+
+=== Size: 100000 ===
+random              : 0.125840 seconds
+ascending           : 0.109230 seconds
+descending          : 0.100965 seconds
+partially_sorted    : 0.102714 seconds
+duplicates_missing  : 0.096656 seconds
+
+
+SELECTION - Sort
+
+=== Size: 100 ===
+random              : 0.000129 seconds
+ascending           : 0.000105 seconds
+descending          : 0.000108 seconds
+partially_sorted    : 0.000099 seconds
+duplicates_missing  : 0.000111 seconds
+
+=== Size: 1000 ===
+random              : 0.010838 seconds
+ascending           : 0.012523 seconds
+descending          : 0.012039 seconds
+partially_sorted    : 0.010703 seconds
+duplicates_missing  : 0.010933 seconds
+
+=== Size: 10000 ===
+random              : 1.150927 seconds
+ascending           : 1.104554 seconds
+descending          : 1.158696 seconds
+partially_sorted    : 1.083959 seconds
+duplicates_missing  : 1.119572 seconds
+
+=== Size: 100000 ===
+random              : 122.724067 seconds
+ascending           : 117.129095 seconds
+descending          : 162.069531 seconds
+partially_sorted    : 144.561673 seconds
+duplicates_missing  : 117.949839 seconds
+
+
+linux
+
+INTEL i5 12450hx
+
+BUBBLE SORT
+=== Size: 100 ===
+random              : 0.000240 seconds
+ascending           : 0.000161 seconds
+descending          : 0.000264 seconds
+partially_sorted    : 0.000185 seconds
+duplicates_missing  : 0.000228 seconds
+
+=== Size: 1000 ===
+random              : 0.034947 seconds
+ascending           : 0.025001 seconds
+descending          : 0.037298 seconds
+partially_sorted    : 0.026726 seconds
+duplicates_missing  : 0.033950 seconds
+
+=== Size: 10000 ===
+random              : 3.709727 seconds
+ascending           : 2.728479 seconds
+descending          : 4.037183 seconds
+partially_sorted    : 2.889715 seconds
+duplicates_missing  : 3.719274 seconds
+
+=== Size: 100000 ===
+random              : 408.368174 seconds
+ascending           : 277.307436 seconds
+descending          : 413.334900 seconds
+partially_sorted    : 296.346340 seconds
+duplicates_missing  : 406.990318 seconds
+
+INSERTION SORT
+=== Size: 100 ===
+random              : 0.000086 seconds
+ascending           : 0.000005 seconds
+descending          : 0.000185 seconds
+partially_sorted    : 0.000018 seconds
+duplicates_missing  : 0.000082 seconds
+
+=== Size: 1000 ===
+random              : 0.009037 seconds
+ascending           : 0.000055 seconds
+descending          : 0.016270 seconds
+partially_sorted    : 0.002342 seconds
+duplicates_missing  : 0.008192 seconds
+
+=== Size: 10000 ===
+random              : 0.879622 seconds
+ascending           : 0.000535 seconds
+descending          : 1.742911 seconds
+partially_sorted    : 0.202435 seconds
+duplicates_missing  : 0.872340 seconds
+
+=== Size: 100000 ===
+random              : 103.164688 seconds
+ascending           : 0.004967 seconds
+descending          : 176.254091 seconds
+partially_sorted    : 20.270737 seconds
+duplicates_missing  : 103.727079 seconds
+
+SELECTION SORT
+
+=== Size: 100 ===
+random              : 0.000118 seconds
+ascending           : 0.000064 seconds
+descending          : 0.000067 seconds
+partially_sorted    : 0.000064 seconds
+duplicates_missing  : 0.000067 seconds
+
+=== Size: 1000 ===
+random              : 0.009461 seconds
+ascending           : 0.009370 seconds
+descending          : 0.010205 seconds
+partially_sorted    : 0.008723 seconds
+duplicates_missing  : 0.008703 seconds
+
+=== Size: 10000 ===
+random              : 0.901571 seconds
+ascending           : 0.882759 seconds
+descending          : 0.945238 seconds
+partially_sorted    : 0.879125 seconds
+duplicates_missing  : 0.911783 seconds
+
+=== Size: 100000 ===
+random              : 95.455826 seconds
+ascending           : 87.206387 seconds
+descending          : 93.256830 seconds
+partially_sorted    : 90.343845 seconds
+duplicates_missing  : 94.739266 seconds
+
+MERGE SORT
+
+=== Size: 100 ===
+random              : 0.000088 seconds
+ascending           : 0.000044 seconds
+descending          : 0.000046 seconds
+partially_sorted    : 0.000046 seconds
+duplicates_missing  : 0.000053 seconds
+
+=== Size: 1000 ===
+random              : 0.000731 seconds
+ascending           : 0.000560 seconds
+descending          : 0.000570 seconds
+partially_sorted    : 0.000675 seconds
+duplicates_missing  : 0.000681 seconds
+
+=== Size: 10000 ===
+random              : 0.010116 seconds
+ascending           : 0.007509 seconds
+descending          : 0.008120 seconds
+partially_sorted    : 0.008812 seconds
+duplicates_missing  : 0.010736 seconds
+
+=== Size: 100000 ===
+random              : 0.128425 seconds
+ascending           : 0.096058 seconds
+descending          : 0.094345 seconds
+partially_sorted    : 0.109971 seconds
+duplicates_missing  : 0.121871 seconds
+
+QUICK SORT
+
+=== Size: 100 ===
+random              : 0.000075 seconds
+ascending           : 0.000037 seconds
+descending          : 0.000033 seconds
+partially_sorted    : 0.000044 seconds
+duplicates_missing  : 0.000018 seconds
+
+=== Size: 1000 ===
+random              : 0.000711 seconds
+ascending           : 0.000429 seconds
+descending          : 0.000404 seconds
+partially_sorted    : 0.000515 seconds
+duplicates_missing  : 0.000381 seconds
+
+=== Size: 10000 ===
+random              : 0.009098 seconds
+ascending           : 0.005183 seconds
+descending          : 0.005237 seconds
+partially_sorted    : 0.006086 seconds
+duplicates_missing  : 0.006014 seconds
+
+=== Size: 100000 ===
+random              : 0.121528 seconds
+ascending           : 0.062959 seconds
+descending          : 0.063541 seconds
+partially_sorted    : 0.072436 seconds
+duplicates_missing  : 0.086984 seconds
+
+HEAP SORT
+
+=== Size: 100 ===
+random              : 0.000072 seconds
+ascending           : 0.000064 seconds
+descending          : 0.000051 seconds
+partially_sorted    : 0.000062 seconds
+duplicates_missing  : 0.000057 seconds
+
+=== Size: 1000 ===
+random              : 0.000972 seconds
+ascending           : 0.001184 seconds
+descending          : 0.000856 seconds
+partially_sorted    : 0.000998 seconds
+duplicates_missing  : 0.000964 seconds
+
+=== Size: 10000 ===
+random              : 0.014156 seconds
+ascending           : 0.014117 seconds
+descending          : 0.012845 seconds
+partially_sorted    : 0.014351 seconds
+duplicates_missing  : 0.016443 seconds
+
+=== Size: 100000 ===
+random              : 0.204662 seconds
+ascending           : 0.175701 seconds
+descending          : 0.166856 seconds
+partially_sorted    : 0.184953 seconds
+duplicates_missing  : 0.199425 seconds
+
+RADIX SORT
+
+=== Size: 100 ===
+random              : 0.000082 seconds
+ascending           : 0.000034 seconds
+descending          : 0.000032 seconds
+partially_sorted    : 0.000032 seconds
+duplicates_missing  : 0.000021 seconds
+
+=== Size: 1000 ===
+random              : 0.000755 seconds
+ascending           : 0.000507 seconds
+descending          : 0.000491 seconds
+partially_sorted    : 0.000507 seconds
+duplicates_missing  : 0.000380 seconds
+
+=== Size: 10000 ===
+random              : 0.008234 seconds
+ascending           : 0.006400 seconds
+descending          : 0.006684 seconds
+partially_sorted    : 0.006536 seconds
+duplicates_missing  : 0.005885 seconds
+
+=== Size: 100000 ===
+random              : 0.119469 seconds
+ascending           : 0.081958 seconds
+descending          : 0.080601 seconds
+partially_sorted    : 0.081531 seconds
+duplicates_missing  : 0.082410 seconds
+
+BUCKET SORT
+
+=== Size: 100 ===
+random              : 0.000058 seconds
+ascending           : 0.000013 seconds
+descending          : 0.000011 seconds
+partially_sorted    : 0.000010 seconds
+duplicates_missing  : 0.000012 seconds
+
+=== Size: 1000 ===
+random              : 0.000167 seconds
+ascending           : 0.000118 seconds
+descending          : 0.000112 seconds
+partially_sorted    : 0.000122 seconds
+duplicates_missing  : 0.000123 seconds
+
+=== Size: 10000 ===
+random              : 0.004670 seconds
+ascending           : 0.005180 seconds
+descending          : 0.001196 seconds
+partially_sorted    : 0.001217 seconds
+duplicates_missing  : 0.001538 seconds
+
+=== Size: 100000 ===
+random              : 0.038138 seconds
+ascending           : 0.018337 seconds
+descending          : 0.023250 seconds
+partially_sorted    : 0.024768 seconds
+duplicates_missing  : 0.047796 seconds
